@@ -36,7 +36,11 @@ gestisce alcun server</strong> e <strong>non riceve alcun dato</strong> dall'app
     l'apertura di app di controllo remoto e le schermate delle Impostazioni da cui si può disattivare la
     protezione. Sui siti non verificati esamina il testo visibile della pagina solo per capire se è un
     negozio online o una pagina di pagamento (es. "Aggiungi al carrello", "Numero carta", "Paga ora") e per
-    riconoscere sconti anomali: dei campi legge solo le etichette, mai quello che la persona scrive. Non legge
+    riconoscere sconti anomali: dei campi legge solo le etichette, mai quello che la persona scrive. Riconosce
+    inoltre alcune finestre di sistema tipiche delle truffe con controllo del telefono: la richiesta di
+    condividere lo schermo, la richiesta di un'altra app di avere il "controllo completo" (accessibilità) e
+    l'installazione di app da fonti sconosciute, per mostrare un avviso. Per capire se è in corso una chiamata
+    usa solo la modalità audio del telefono: non legge chiamate, numeri o registro chiamate. Non legge
     la rubrica o le foto. I testi letti sono analizzati in memoria e scartati subito.</li>
   <li><strong>SMS, email, messaggi e social</strong>: solo nelle app di SMS, email, chat e social (es. Messaggi,
     Gmail, Outlook, WhatsApp, Telegram, Messenger, Instagram, Facebook) il servizio di accessibilità esamina il testo

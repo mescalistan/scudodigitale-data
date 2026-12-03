@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-21",
+  "updated": "2026-12-03",
   "note": "Numeri di assistenza e blocco carte pubblicati sui siti ufficiali. Solo cifre, senza +39. 'official_display_number': numero principale da mostrare all'utente. 'prefixes': numerazioni da cui l'ente dichiara di chiamare. 'phone_support': false se l'ente non ha assistenza telefonica con operatore.",
   "brands": [
     {
@@ -380,6 +380,128 @@
       "sources": [
         "https://www.revolut.com/it-IT/contact-us/",
         "https://help.revolut.com/en-IT/help/profile-and-plan/how-can-i-contact-revolut-support/"
+      ]
+    },
+    {
+      "name": "BNL",
+      "numbers": [
+        "060060",
+        "800900900"
+      ],
+      "official_display_number": "060 060",
+      "sources": [
+        "https://bnl.it/rsc/SupportingFiles/crc.pdf"
+      ]
+    },
+    {
+      "name": "Deutsche Bank",
+      "numbers": [
+        "026995",
+        "800207167"
+      ],
+      "official_display_number": "02 6995",
+      "sources": [
+        "https://japan.db.com/italia/documents/2026/08/ContrattoQuadrodelContoCorrente2026.pdf",
+        "https://poliziadistato.it/articolo/pdf/18536"
+      ]
+    },
+    {
+      "name": "Banca Ifis",
+      "numbers": [
+        "800522122",
+        "800712433",
+        "0415027646"
+      ],
+      "official_display_number": "800 522 122",
+      "sources": [
+        "https://bancaifis.it/app/uploads/2024/11/RENDIMAX-CONTO-CORRENTE-DOCUMENTO-INFORMATIVO-SULLE-SPESE_20.11.2024.pdf"
+      ]
+    },
+    {
+      "name": "Banca Popolare di Bari",
+      "numbers": [
+        "800005444",
+        "0805215399"
+      ],
+      "official_display_number": "800 005 444",
+      "sources": [
+        "https://www.cariorvieto.it/content/dam/bpb/Gruppo/Ufficio%20Comunicazione%20T/Informazioni%20sull'intermediario%20e%20sui%20servizi%20che%20offre.pdf"
+      ]
+    },
+    {
+      "name": "Agos",
+      "numbers": [
+        "800129010",
+        "0269943001"
+      ],
+      "official_display_number": "800 129 010",
+      "sources": [
+        "https://www.facile.it/banche-finanziarie/agos/numero-verde-assistenza-clienti.html"
+      ]
+    },
+    {
+      "name": "Mastercard",
+      "numbers": [
+        "800870866"
+      ],
+      "official_display_number": "800 870 866",
+      "sources": [
+        "https://www.mastercard.com/it/it/personale/ottieni-assistenza.html"
+      ]
+    },
+    {
+      "name": "Visa",
+      "numbers": [
+        "800819014"
+      ],
+      "official_display_number": "800 819 014",
+      "sources": [
+        "https://bnl.it/rsc/SupportingFiles/CARTE_Elenco_numeri_verdi_VISA.pdf"
+      ]
+    },
+    {
+      "name": "Fideuram",
+      "numbers": [
+        "800099300",
+        "800991188",
+        "0114132710"
+      ],
+      "official_display_number": "800 099 300",
+      "sources": [
+        "https://fideuramdirect.it/content/dam/fideuram-direct/documenti/trasparenza/trasparenza-bancaria/guide-pratiche/guida-ai-servizi-fideuram-online.pdf"
+      ]
+    },
+    {
+      "name": "illimity",
+      "numbers": [
+        "0282849660",
+        "800894477"
+      ],
+      "official_display_number": "02 8284 9660",
+      "sources": [
+        "https://a.storyblok.com/f/186519/x/60fb3311ae/foglio_informativo_conto_di_base_15072025.pdf"
+      ]
+    },
+    {
+      "name": "Mooney",
+      "numbers": [
+        "800005005",
+        "0230458205"
+      ],
+      "official_display_number": "800 005 005",
+      "sources": [
+        "https://mooney.it/cms/api/documents/assets/carta-mooney-termini-condizioni"
+      ]
+    },
+    {
+      "name": "Santander Consumer Bank",
+      "numbers": [
+        "800822056",
+        "0116319111"
+      ],
+      "official_display_number": "800 822 056",
+      "sources": [
+        "https://santanderconsumer.it/sites/default/files/pdfshare/FITelephoneInternetBanking.pdf"
       ]
     }
   ]
