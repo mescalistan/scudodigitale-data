@@ -62,8 +62,13 @@ gestisce alcun server</strong> e <strong>non riceve alcun dato</strong> dall'app
 <h2>Dati trasmessi</h2>
 <ul>
   <li><strong>Liste anti-truffa</strong>: l'app scarica periodicamente liste pubbliche (HaGeZi,
-    OpenPhish, Phishing Army, Block List Project, CONSOB, CERT-AgID) e la rubrica pubblica dei numeri ufficiali di banche ed enti. Le richieste non contengono
-    dati personali.</li>
+    OpenPhish, Phishing Army, Block List Project, CONSOB, CERT-AgID), la rubrica pubblica dei numeri ufficiali di banche ed enti
+    e il file pubblico delle regole anti-truffa (<code>scam_rules.json</code>, con i domini degli avvisi di Polizia Postale,
+    CERT-AgID, FTC e NCSC). Sono download in sola lettura: le richieste non contengono dati personali né il contenuto dei
+    messaggi, che resta analizzato solo sul telefono.</li>
+  <li><strong>Blocco della pubblicità (facoltativo, spento di serie)</strong>: se attivi l'interruttore "Blocca pubblicità
+    invasiva e tracker", l'app scarica in sola lettura anche una lista pubblica di domini pubblicitari (HaGeZi Light).
+    Il blocco avviene sul telefono e non viene registrato né inviato a nessuno.</li>
   <li><strong>Verifica dei negozi online (disattivabile)</strong>: solo quando si apre un negozio online non presente
     tra i siti noti, l'app può interrogare il servizio pubblico <a href="https://rdap.org">rdap.org</a> per conoscere i
     dati pubblici di registrazione del dominio (data di creazione e Paese). Al servizio viene

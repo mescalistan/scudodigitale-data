@@ -1,0 +1,195 @@
+{
+ "domains": {
+  "ccprotezione-minori.com": "2026-12-20"
+ },
+ "alerts": {
+  "https://www.commissariatodips.it/notizie/articolo/false-richieste-di-documentazione-a-nome-della-polizia-postale-attenzione-alle-pec-fraudolente/index.html": {
+   "source": "Polizia di Stato – Commissariato di PS Online",
+   "title": "FALSE RICHIESTE DI DOCUMENTAZIONE A NOME DELLA POLIZIA POSTALE: ATTENZIONE ALLE PEC FRAUDOLENTE",
+   "date": "Thu, 03 Dec 2026 18:46:57 +0100",
+   "seen": "2026-12-20",
+   "page_checked": "2026-12-20"
+  },
+  "https://www.commissariatodips.it/notizie/articolo/operazione-motors-scam/index.html": {
+   "source": "Polizia di Stato – Commissariato di PS Online",
+   "title": "Operazione “Motors Scam”",
+   "date": "Tue, 24 Nov 2026 10:11:52 +0100",
+   "seen": "2026-12-20",
+   "page_checked": "2026-12-20"
+  },
+  "https://www.commissariatodips.it/notizie/articolo/black-friday-attenti-alle-truffe-1/index.html": {
+   "source": "Polizia di Stato – Commissariato di PS Online",
+   "title": "BLACK FRIDAY ATTENTI ALLE TRUFFE",
+   "date": "Mon, 23 Nov 2026 10:37:07 +0100",
+   "seen": "2026-12-20",
+   "page_checked": "2026-12-20"
+  },
+  "https://www.commissariatodips.it/notizie/articolo/falsi-sms-a-nome-nexi-non-farti-ingannare-dallurgenza/index.html": {
+   "source": "Polizia di Stato – Commissariato di PS Online",
+   "title": "FALSI SMS A NOME NEXI: NON FARTI INGANNARE DALL'URGENZA",
+   "date": "Fri, 06 Nov 2026 16:09:33 +0100",
+   "seen": "2026-12-20",
+   "page_checked": "2026-12-20"
+  },
+  "https://www.commissariatodips.it/notizie/articolo/biglietti-per-eventi-attenzione-ai-falsi-profili-social-delle-piattaforme-di-prevendita/index.html": {
+   "source": "Polizia di Stato – Commissariato di PS Online",
+   "title": "BIGLIETTI PER EVENTI: ATTENZIONE AI FALSI PROFILI SOCIAL DELLE PIATTAFORME DI PREVENDITA",
+   "date": "Fri, 30 Oct 2026 08:59:01 +0100",
+   "seen": "2026-12-20",
+   "page_checked": "2026-12-20"
+  },
+  "https://www.commissariatodips.it/notizie/articolo/nuova-ondata-di-furti-di-account-whatsapp-attenzione-ai-falsi-concorsi-online/index.html": {
+   "source": "Polizia di Stato – Commissariato di PS Online",
+   "title": "NUOVA ONDATA DI FURTI DI ACCOUNT WHATSAPP: ATTENZIONE AI FALSI CONCORSI ONLINE",
+   "date": "Sat, 10 Oct 2026 09:00:00 +0200",
+   "seen": "2026-12-20",
+   "page_checked": "2026-12-20"
+  },
+  "https://www.commissariatodips.it/notizie/articolo/biglietti-per-concerti-occhio-alle-truffe/index.html": {
+   "source": "Polizia di Stato – Commissariato di PS Online",
+   "title": "BIGLIETTI PER CONCERTI. OCCHIO ALLE TRUFFE!",
+   "date": "Fri, 25 Sep 2026 18:47:49 +0200",
+   "seen": "2026-12-20",
+   "page_checked": "2026-12-20"
+  },
+  "https://www.commissariatodips.it/notizie/articolo/siti-clone-e-intelligenza-artificiale-attenzione-alle-truffe/index.html": {
+   "source": "Polizia di Stato – Commissariato di PS Online",
+   "title": "SITI CLONE E INTELLIGENZA ARTIFICIALE: ATTENZIONE ALLE TRUFFE",
+   "date": "Fri, 25 Sep 2026 12:53:16 +0200",
+   "seen": "2026-12-20",
+   "page_checked": "2026-12-20"
+  },
+  "https://www.commissariatodips.it/notizie/articolo/falso-sito-di-trading-online-denunciate-otto-persone/index.html": {
+   "source": "Polizia di Stato – Commissariato di PS Online",
+   "title": "FALSO SITO DI TRADING ONLINE, DENUNCIATE OTTO PERSONE",
+   "date": "Mon, 07 Sep 2026 11:07:18 +0200",
+   "seen": "2026-12-20",
+   "page_checked": "2026-12-20"
+  },
+  "https://www.commissariatodips.it/notizie/articolo/whatsapp-nuova-ondata-di-attacchi-zero-click-i-consigli-della-polizia-di-stato/index.html": {
+   "source": "Polizia di Stato – Commissariato di PS Online",
+   "title": "WHATSAPP, NUOVA ONDATA DI ATTACCHI “ZERO-CLICK”. I CONSIGLI DELLA POLIZIA DI STATO",
+   "date": "Fri, 28 Aug 2026 19:17:47 +0200",
+   "seen": "2026-12-20",
+   "page_checked": "2026-12-20"
+  },
+  "https://www.commissariatodips.it/notizie/articolo/richieste-di-denaro-e-furto-dellaccount-whatsapp/index.html": {
+   "source": "Polizia di Stato – Commissariato di PS Online",
+   "title": "Richieste di denaro e furto dell’account WhatsApp",
+   "date": "Tue, 25 Aug 2026 13:38:12 +0200",
+   "seen": "2026-12-20",
+   "page_checked": "2026-12-20"
+  },
+  "https://www.commissariatodips.it/notizie/articolo/richieste-di-pagamento-tramite-app-occhio-alle-truffe/index.html": {
+   "source": "Polizia di Stato – Commissariato di PS Online",
+   "title": "RICHIESTE DI PAGAMENTO TRAMITE APP: OCCHIO ALLE TRUFFE!",
+   "date": "Mon, 17 Aug 2026 17:22:42 +0200",
+   "seen": "2026-12-20",
+   "page_checked": "2026-12-20"
+  },
+  "https://www.commissariatodips.it/notizie/articolo/polizia-di-stato-attenzione-alle-truffe-online-a-nome-delle-forze-di-polizia/index.html": {
+   "source": "Polizia di Stato – Commissariato di PS Online",
+   "title": "POLIZIA DI STATO: ATTENZIONE ALLE TRUFFE ONLINE A NOME DELLE FORZE DI POLIZIA.",
+   "date": "Mon, 10 Aug 2026 13:04:15 +0200",
+   "seen": "2026-12-20",
+   "page_checked": "2026-12-20"
+  },
+  "https://www.commissariatodips.it/notizie/articolo/richieste-di-pagamento-per-presunte-infrazioni-stradali-via-sms-attenzione-alle-truffe/index.html": {
+   "source": "Polizia di Stato – Commissariato di PS Online",
+   "title": "Richieste di pagamento per presunte infrazioni stradali via SMS: attenzione alle truffe",
+   "date": "Wed, 05 Aug 2026 12:20:57 +0200",
+   "seen": "2026-12-20",
+   "page_checked": "2026-12-20"
+  },
+  "https://www.commissariatodips.it/notizie/articolo/concerto-sold-out-attenzione-alle-truffe/index.html": {
+   "source": "Polizia di Stato – Commissariato di PS Online",
+   "title": "CONCERTO SOLD OUT? ATTENZIONE ALLE TRUFFE!",
+   "date": "Thu, 30 Jul 2026 16:54:56 +0200",
+   "seen": "2026-12-20",
+   "page_checked": "2026-12-20"
+  },
+  "https://www.commissariatodips.it/notizie/articolo/nuova-campagna-di-phishing-diretta-al-portale-online-idealistait/index.html": {
+   "source": "Polizia di Stato – Commissariato di PS Online",
+   "title": "Nuova campagna di phishing diretta al portale online “idealista.it\"",
+   "date": "Thu, 09 Jul 2026 12:49:23 +0200",
+   "seen": "2026-12-20",
+   "page_checked": "2026-12-20"
+  },
+  "https://www.commissariatodips.it/notizie/articolo/nuova-campagna-di-smishing-il-tuo-treno-e-arrivato-in-ritardo-hai-diritto-a-un-indennizzo/index.html": {
+   "source": "Polizia di Stato – Commissariato di PS Online",
+   "title": "Nuova campagna di Smishing: “Il tuo treno è arrivato in ritardo. Hai diritto a un indennizzo”",
+   "date": "Wed, 08 Jul 2026 13:08:34 +0200",
+   "seen": "2026-12-20",
+   "page_checked": "2026-12-20"
+  },
+  "https://cert-agid.gov.it/news/false-convocazioni-giudiziarie-a-nome-della-polizia-postale-e-di-europol/": {
+   "source": "CERT-AgID",
+   "title": "False convocazioni giudiziarie a nome della Polizia Postale e di Europol",
+   "date": "Wed, 16 Dec 2026 09:23:45 +0000",
+   "seen": "2026-12-20",
+   "page_checked": "2026-12-20"
+  },
+  "https://cert-agid.gov.it/news/falsi-solleciti-di-pagamento-via-pec-allegati-html-per-distribuire-il-malware-mintsloader-su-windows/": {
+   "source": "CERT-AgID",
+   "title": "Falsi solleciti di pagamento via PEC: allegati HTML per distribuire il malware Mintsloader su Windows",
+   "date": "Tue, 15 Dec 2026 15:59:07 +0000",
+   "seen": "2026-12-20",
+   "page_checked": "2026-12-20"
+  },
+  "https://cert-agid.gov.it/news/campagna-di-phishing-via-pec-a-tema-bancoposta-mirata-a-truffare-clienti-di-poste-italiane/": {
+   "source": "CERT-AgID",
+   "title": "Campagna di phishing via PEC a tema BancoPosta mirata a truffare clienti di Poste Italiane",
+   "date": "Wed, 09 Dec 2026 16:04:11 +0000",
+   "seen": "2026-12-20",
+   "page_checked": "2026-12-20"
+  },
+  "https://cert-agid.gov.it/news/false-richieste-di-documenti-riservati-via-pec-a-nome-della-procura-di-roma/": {
+   "source": "CERT-AgID",
+   "title": "False richieste di documenti riservati via PEC a nome della Procura di Roma",
+   "date": "Thu, 03 Dec 2026 16:28:27 +0000",
+   "seen": "2026-12-20"
+  },
+  "https://cert-agid.gov.it/news/clickfix-falsa-verifica-cloudflare-su-un-portale-scolastico-diffonde-nuovo-rat-olympic-0-1-0/": {
+   "source": "CERT-AgID",
+   "title": "ClickFix: falsa verifica Cloudflare su un portale scolastico diffonde nuovo RAT Olympic 0.1.0",
+   "date": "Fri, 27 Nov 2026 12:18:52 +0000",
+   "seen": "2026-12-20"
+  },
+  "https://cert-agid.gov.it/news/lidentita-digitale-cie-nel-mirino-dei-criminali-con-phishing-interattivo/": {
+   "source": "CERT-AgID",
+   "title": "L’identità digitale CIE nel mirino dei criminali con phishing interattivo",
+   "date": "Thu, 26 Nov 2026 09:26:18 +0000",
+   "seen": "2026-12-20"
+  },
+  "https://cert-agid.gov.it/news/phishing-infocamere-volto-al-furto-di-credenziali/": {
+   "source": "CERT-AgID",
+   "title": "Phishing Infocamere volto al furto di credenziali",
+   "date": "Tue, 24 Nov 2026 14:35:16 +0000",
+   "seen": "2026-12-20"
+  },
+  "https://cert-agid.gov.it/news/malware-mirax-veicolato-in-italia-tramite-falso-domini-di-agenzia-delle-entrate-e-finto-aggiornamento-app-io/": {
+   "source": "CERT-AgID",
+   "title": "Malware Mirax veicolato in Italia tramite falso dominio di Agenzia delle Entrate e finto aggiornamento App IO",
+   "date": "Tue, 17 Nov 2026 17:25:15 +0000",
+   "seen": "2026-12-20"
+  },
+  "https://cert-agid.gov.it/news/falso-portale-del-sistema-tessera-sanitaria-prende-di-mira-gli-operatori-della-sanita-obiettivo-le-credenziali-spid-otp-e-documenti-didentita/": {
+   "source": "CERT-AgID",
+   "title": "Falso portale del Sistema Tessera Sanitaria prende di mira gli operatori della sanità: obiettivo le credenziali SPID, OTP e documenti d’identità",
+   "date": "Tue, 17 Nov 2026 16:42:16 +0000",
+   "seen": "2026-12-20"
+  },
+  "https://cert-agid.gov.it/news/falso-sito-inps-in-allestimento-per-futura-distribuzione-di-apk-malevolo/": {
+   "source": "CERT-AgID",
+   "title": "Falso sito INPS in allestimento per futura distribuzione di APK malevolo",
+   "date": "Wed, 11 Nov 2026 14:35:02 +0000",
+   "seen": "2026-12-20"
+  },
+  "https://www.ncsc.gov.uk/blogs/sim-swap-fraud-how-criminals-use-phone-numbers-to-access-your-online-accounts": {
+   "source": "NCSC UK",
+   "title": "SIM swap fraud: how criminals use phone numbers to access your online accounts",
+   "date": "Tue, 08 Dec 2026 12:00:00 +0000",
+   "seen": "2026-12-20"
+  }
+ }
+}

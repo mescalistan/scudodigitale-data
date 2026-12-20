@@ -1,0 +1,330 @@
+{
+  "schema": 1,
+  "updated": "2026-12-20",
+  "description": "Regole anti-truffa testuali di Scudo Digitale. Ogni regola scatta solo se nel messaggio c'è almeno una parola di OGNI gruppo di required_any (vicine tra loro), nessuna parola di exclude_if e almeno min_boost segnali di optional_boost (link, phone, urgency, payment, data_request). Le parole sono radici minuscole senza accenti.",
+  "rules": [
+    {
+      "id": "energy_refund",
+      "title": "Truffa del finto rimborso sulle bollette",
+      "advice": "Nessun fornitore di luce e gas né ARERA rimborsa le bollette con un link via SMS o email. Non inserire i dati della carta: controlla solo dall'app o dall'area clienti ufficiale del tuo fornitore.",
+      "severity": "HIGH",
+      "source": "Polizia Postale (Commissariato di PS Online), CERT-AgID",
+      "required_any": [
+        [
+          "rimbors",
+          "accredit",
+          "credito a tuo favore",
+          "somma a tuo favore",
+          "restituzion"
+        ],
+        [
+          "bollett",
+          "luce e gas",
+          "energia elettrica",
+          "fornitura",
+          "arera",
+          "enel",
+          "hera",
+          "edison",
+          "plenitude",
+          "servizio elettrico"
+        ]
+      ],
+      "optional_boost": [
+        "link",
+        "data_request",
+        "urgency"
+      ],
+      "min_boost": 1,
+      "exclude_if": [
+        "nessuna azione richiesta",
+        "verra accreditato in bolletta",
+        "compensato nella prossima bolletta"
+      ]
+    },
+    {
+      "id": "health_card_expiry",
+      "title": "Truffa della finta tessera sanitaria in scadenza",
+      "advice": "La nuova tessera sanitaria arriva da sola per posta, gratis: nessun ente chiede dati, pagamenti o di aprire un link per rinnovarla. Ignora il messaggio.",
+      "severity": "HIGH",
+      "source": "Polizia Postale (Commissariato di PS Online)",
+      "required_any": [
+        [
+          "tessera sanitaria",
+          "carta nazionale dei servizi",
+          "tessera europea",
+          "tessera team"
+        ],
+        [
+          "scad",
+          "rinnov",
+          "sostituzion",
+          "nuova tessera",
+          "bloccat",
+          "disattiv",
+          "aggiorna"
+        ]
+      ],
+      "optional_boost": [
+        "link",
+        "payment",
+        "data_request"
+      ],
+      "min_boost": 1,
+      "exclude_if": []
+    },
+    {
+      "id": "safe_account_transfer",
+      "title": "Truffa del «conto sicuro»",
+      "advice": "Nessuna banca, Polizia o ufficio antifrode chiede MAI di spostare i soldi su un «conto sicuro». È sempre una truffa: non fare bonifici, chiudi e chiama tu il numero sul retro della carta.",
+      "severity": "HIGH",
+      "source": "Polizia Postale, FTC Consumer Alerts, NCSC",
+      "required_any": [
+        [
+          "conto sicuro",
+          "conto protetto",
+          "conto di sicurezza",
+          "conto tecnico",
+          "conto temporaneo",
+          "conto di appoggio",
+          "safe account"
+        ],
+        [
+          "trasfer",
+          "bonific",
+          "spost",
+          "al sicuro",
+          "deposit",
+          "versa"
+        ]
+      ],
+      "optional_boost": [
+        "phone",
+        "link",
+        "urgency",
+        "payment"
+      ],
+      "min_boost": 1,
+      "exclude_if": []
+    },
+    {
+      "id": "fake_fraud_department",
+      "title": "Finto ufficio antifrode al telefono",
+      "advice": "Banche e Polizia non ti chiamano per «bloccare un attacco» chiedendoti codici o bonifici. Non richiamare il numero del messaggio: chiama tu il numero ufficiale della tua banca.",
+      "severity": "MEDIUM",
+      "source": "Polizia Postale, FTC Consumer Alerts",
+      "required_any": [
+        [
+          "antifrode",
+          "ufficio sicurezza",
+          "reparto sicurezza",
+          "operatore della sicurezza",
+          "centro sicurezza",
+          "servizio frodi"
+        ],
+        [
+          "chiam",
+          "contatt",
+          "richiam",
+          "verrai contattat",
+          "sarai contattat",
+          "attendi la chiamata"
+        ]
+      ],
+      "optional_boost": [
+        "phone",
+        "urgency",
+        "payment"
+      ],
+      "min_boost": 2,
+      "exclude_if": [
+        "non ti chiederemo mai",
+        "non chiediamo mai"
+      ]
+    },
+    {
+      "id": "customs_parcel",
+      "title": "Truffa del finto pacco fermo in dogana",
+      "advice": "Dazi e spese doganali si pagano al corriere alla consegna o nell'area ufficiale del corriere, mai con un link via SMS. Controlla il codice di spedizione solo sul sito ufficiale.",
+      "severity": "HIGH",
+      "source": "Polizia Postale, CERT-AgID, NCSC",
+      "required_any": [
+        [
+          "dogan",
+          "dazi",
+          "dazio",
+          "sdoganament",
+          "customs"
+        ],
+        [
+          "pacco",
+          "spedizion",
+          "consegn",
+          "collo",
+          "parcel",
+          "ordine"
+        ]
+      ],
+      "optional_boost": [
+        "link",
+        "payment"
+      ],
+      "min_boost": 2,
+      "exclude_if": []
+    },
+    {
+      "id": "marketplace_payment",
+      "title": "Truffa della finta vendita su Vinted o Subito",
+      "advice": "Su Vinted, Subito e simili il pagamento si riceve solo dentro l'app. Nessun acquirente vero ti manda un link per «ricevere i soldi» o chiede i dati della carta: non aprirlo.",
+      "severity": "HIGH",
+      "source": "Polizia Postale (Commissariato di PS Online)",
+      "required_any": [
+        [
+          "vinted",
+          "subito.it",
+          "wallapop",
+          "marketplace",
+          "kijiji",
+          "annuncio"
+        ],
+        [
+          "pagamento ricevuto",
+          "ricevere il pagamento",
+          "ricevere il denaro",
+          "ricevere i soldi",
+          "ricevi i soldi",
+          "conferma la vendita",
+          "fondi in attesa",
+          "ha gia pagato",
+          "acquirente ha pagato",
+          "spedizione sicura",
+          "consegna sicura",
+          "incassa"
+        ]
+      ],
+      "optional_boost": [
+        "link",
+        "data_request"
+      ],
+      "min_boost": 1,
+      "exclude_if": []
+    },
+    {
+      "id": "cloud_streaming_suspended",
+      "title": "Finto avviso di cloud pieno o abbonamento sospeso",
+      "advice": "Spazio cloud pieno o pagamento non riuscito? Controlla solo dall'app ufficiale (iCloud, Google, Netflix...). Non aprire il link del messaggio e non inserire i dati della carta.",
+      "severity": "HIGH",
+      "source": "CERT-AgID, NCSC, FTC Consumer Alerts",
+      "required_any": [
+        [
+          "icloud",
+          "google drive",
+          "google foto",
+          "spazio di archiviazione",
+          "archivio cloud",
+          "cloud",
+          "netflix",
+          "disney",
+          "prime video",
+          "dazn",
+          "spotify",
+          "abbonament"
+        ],
+        [
+          "pieno",
+          "esaurit",
+          "sospes",
+          "scadut",
+          "pagamento non riuscito",
+          "pagamento rifiutato",
+          "verranno eliminat",
+          "verranno cancellat",
+          "saranno eliminat",
+          "saranno cancellat"
+        ]
+      ],
+      "optional_boost": [
+        "link"
+      ],
+      "min_boost": 1,
+      "exclude_if": []
+    },
+    {
+      "id": "fake_judicial_summons",
+      "title": "Falsa convocazione di Polizia o Procura",
+      "advice": "Polizia, Procura ed Europol non mandano convocazioni o accuse via SMS, email o chat con link o richieste di pagamento. Non rispondere e non aprire allegati: in dubbio, chiama il 113.",
+      "severity": "HIGH",
+      "source": "CERT-AgID (dicembre 2026), Polizia Postale",
+      "required_any": [
+        [
+          "convocazion",
+          "citazione",
+          "mandato",
+          "a suo carico",
+          "a tuo carico",
+          "procedimento penale",
+          "indagin",
+          "reato",
+          "denuncia"
+        ],
+        [
+          "polizia",
+          "procura",
+          "europol",
+          "interpol",
+          "carabinieri",
+          "tribunale",
+          "guardia di finanza",
+          "gendarmeria"
+        ]
+      ],
+      "optional_boost": [
+        "link",
+        "data_request",
+        "urgency",
+        "payment"
+      ],
+      "min_boost": 1,
+      "exclude_if": [
+        "commissariatodips.it"
+      ]
+    },
+    {
+      "id": "fake_app_io_cie",
+      "title": "Finto aggiornamento di App IO, CIE o SPID",
+      "advice": "App IO si aggiorna solo dal Play Store e la CIE non scade con un SMS. Non installare app da link e non inserire PIN o credenziali: usa solo l'app ufficiale.",
+      "severity": "HIGH",
+      "source": "CERT-AgID (novembre 2026)",
+      "required_any": [
+        [
+          "app io",
+          "appio",
+          "cie id",
+          "carta d'identita elettronica",
+          "identita digitale",
+          "spid"
+        ],
+        [
+          "aggiorn",
+          "scarica",
+          "installa",
+          "riattiv",
+          "scad",
+          "verifica",
+          "sospes"
+        ]
+      ],
+      "optional_boost": [
+        "link"
+      ],
+      "min_boost": 1,
+      "exclude_if": [
+        "io.italia.it",
+        "id.gov.it",
+        "ioapp.it",
+        "play.google.com"
+      ]
+    }
+  ],
+  "last_check": "2026-12-20"
+}
