@@ -1,6 +1,7 @@
 {
  "domains": {
-  "ccprotezione-minori.com": "2026-12-20"
+  "ccprotezione-minori.com": "2026-12-20",
+  "sistemats4sanitafinanzeit.online": "2026-12-20"
  },
  "alerts": {
   "https://www.commissariatodips.it/notizie/articolo/false-richieste-di-documentazione-a-nome-della-polizia-postale-attenzione-alle-pec-fraudolente/index.html": {
@@ -147,49 +148,57 @@
    "source": "CERT-AgID",
    "title": "False richieste di documenti riservati via PEC a nome della Procura di Roma",
    "date": "Thu, 03 Dec 2026 16:28:27 +0000",
-   "seen": "2026-12-20"
+   "seen": "2026-12-20",
+   "page_checked": "2026-12-20"
   },
   "https://cert-agid.gov.it/news/clickfix-falsa-verifica-cloudflare-su-un-portale-scolastico-diffonde-nuovo-rat-olympic-0-1-0/": {
    "source": "CERT-AgID",
    "title": "ClickFix: falsa verifica Cloudflare su un portale scolastico diffonde nuovo RAT Olympic 0.1.0",
    "date": "Fri, 27 Nov 2026 12:18:52 +0000",
-   "seen": "2026-12-20"
+   "seen": "2026-12-20",
+   "page_checked": "2026-12-20"
   },
   "https://cert-agid.gov.it/news/lidentita-digitale-cie-nel-mirino-dei-criminali-con-phishing-interattivo/": {
    "source": "CERT-AgID",
    "title": "L’identità digitale CIE nel mirino dei criminali con phishing interattivo",
    "date": "Thu, 26 Nov 2026 09:26:18 +0000",
-   "seen": "2026-12-20"
+   "seen": "2026-12-20",
+   "page_checked": "2026-12-20"
   },
   "https://cert-agid.gov.it/news/phishing-infocamere-volto-al-furto-di-credenziali/": {
    "source": "CERT-AgID",
    "title": "Phishing Infocamere volto al furto di credenziali",
    "date": "Tue, 24 Nov 2026 14:35:16 +0000",
-   "seen": "2026-12-20"
+   "seen": "2026-12-20",
+   "page_checked": "2026-12-20"
   },
   "https://cert-agid.gov.it/news/malware-mirax-veicolato-in-italia-tramite-falso-domini-di-agenzia-delle-entrate-e-finto-aggiornamento-app-io/": {
    "source": "CERT-AgID",
    "title": "Malware Mirax veicolato in Italia tramite falso dominio di Agenzia delle Entrate e finto aggiornamento App IO",
    "date": "Tue, 17 Nov 2026 17:25:15 +0000",
-   "seen": "2026-12-20"
+   "seen": "2026-12-20",
+   "page_checked": "2026-12-20"
   },
   "https://cert-agid.gov.it/news/falso-portale-del-sistema-tessera-sanitaria-prende-di-mira-gli-operatori-della-sanita-obiettivo-le-credenziali-spid-otp-e-documenti-didentita/": {
    "source": "CERT-AgID",
    "title": "Falso portale del Sistema Tessera Sanitaria prende di mira gli operatori della sanità: obiettivo le credenziali SPID, OTP e documenti d’identità",
    "date": "Tue, 17 Nov 2026 16:42:16 +0000",
-   "seen": "2026-12-20"
+   "seen": "2026-12-20",
+   "page_checked": "2026-12-20"
   },
   "https://cert-agid.gov.it/news/falso-sito-inps-in-allestimento-per-futura-distribuzione-di-apk-malevolo/": {
    "source": "CERT-AgID",
    "title": "Falso sito INPS in allestimento per futura distribuzione di APK malevolo",
    "date": "Wed, 11 Nov 2026 14:35:02 +0000",
-   "seen": "2026-12-20"
+   "seen": "2026-12-20",
+   "page_checked": "2026-12-20"
   },
   "https://www.ncsc.gov.uk/blogs/sim-swap-fraud-how-criminals-use-phone-numbers-to-access-your-online-accounts": {
    "source": "NCSC UK",
    "title": "SIM swap fraud: how criminals use phone numbers to access your online accounts",
    "date": "Tue, 08 Dec 2026 12:00:00 +0000",
-   "seen": "2026-12-20"
+   "seen": "2026-12-20",
+   "page_checked": "2026-12-20"
   }
  }
 }

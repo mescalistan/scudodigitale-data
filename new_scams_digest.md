@@ -43,4 +43,4 @@ Ultimo controllo: 2026-12-20. Avvisi su truffe via SMS, email, telefono e chat d
 - FTC Consumer Alerts: https://www.consumer.ftc.gov/blog/gd-rss.xml non disponibile (HTTPError)
 - FTC Consumer Alerts: nessun indirizzo disponibile oggi
 - NCSC UK: 20 avvisi letti da https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml
-- Pagine di avvisi lette: 20
+- Pagine di avvisi lette: 8
