@@ -1,9 +1,10 @@
 # Nuove truffe segnalate
 
-Ultimo controllo: 2026-12-21. Avvisi su truffe via SMS, email, telefono e chat da valutare per nuove regole in `scam_rules.json` (le regole si scrivono a mano e si validano con `python scripts/collect_alerts.py --check`).
+Ultimo controllo: 2026-12-22. Avvisi su truffe via SMS, email, telefono e chat da valutare per nuove regole in `scam_rules.json` (le regole si scrivono a mano e si validano con `python scripts/collect_alerts.py --check`).
 
 | Visto il | Fonte | Avviso |
 |---|---|---|
+| 2026-12-22 | CERT-AgID | [Falsi documenti di spedizione veicolano Overlord RAT](https://cert-agid.gov.it/news/falsi-documenti-di-spedizione-veicolano-overlord-rat/) |
 | 2026-12-20 | Polizia di Stato – Commissariato di PS Online | [FALSE RICHIESTE DI DOCUMENTAZIONE A NOME DELLA POLIZIA POSTALE: ATTENZIONE ALLE PEC FRAUDOLENTE](https://www.commissariatodips.it/notizie/articolo/false-richieste-di-documentazione-a-nome-della-polizia-postale-attenzione-alle-pec-fraudolente/index.html) |
 | 2026-12-20 | Polizia di Stato – Commissariato di PS Online | [Operazione “Motors Scam”](https://www.commissariatodips.it/notizie/articolo/operazione-motors-scam/index.html) |
 | 2026-12-20 | Polizia di Stato – Commissariato di PS Online | [BLACK FRIDAY ATTENTI ALLE TRUFFE](https://www.commissariatodips.it/notizie/articolo/black-friday-attenti-alle-truffe-1/index.html) |
@@ -43,4 +44,4 @@ Ultimo controllo: 2026-12-21. Avvisi su truffe via SMS, email, telefono e chat d
 - FTC Consumer Alerts: https://www.consumer.ftc.gov/blog/gd-rss.xml non disponibile (HTTPError)
 - FTC Consumer Alerts: nessun indirizzo disponibile oggi
 - NCSC UK: 20 avvisi letti da https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml
-- Pagine di avvisi lette: 0
+- Pagine di avvisi lette: 1
