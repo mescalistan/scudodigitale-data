@@ -4,6 +4,13 @@
   "sistemats4sanitafinanzeit.online": "2026-12-20"
  },
  "alerts": {
+  "https://cert-agid.gov.it/news/btmob-rat-diffuso-via-sms-attraverso-un-falso-sito-della-regione-toscana/": {
+   "source": "CERT-AgID",
+   "title": "BTMob RAT diffuso via SMS attraverso un falso sito della Regione Toscana",
+   "date": "Wed, 23 Dec 2026 13:13:21 +0000",
+   "seen": "2026-12-24",
+   "page_checked": "2026-12-24"
+  },
   "https://cert-agid.gov.it/news/falso-rimborso-inps-un-operatore-guida-la-vittima-in-tempo-reale/": {
    "source": "CERT-AgID",
    "title": "Falso rimborso INPS: un operatore guida la vittima in tempo reale",

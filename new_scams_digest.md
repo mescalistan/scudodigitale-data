@@ -1,9 +1,10 @@
 # Nuove truffe segnalate
 
-Ultimo controllo: 2026-12-23. Avvisi su truffe via SMS, email, telefono e chat da valutare per nuove regole in `scam_rules.json` (le regole si scrivono a mano e si validano con `python scripts/collect_alerts.py --check`).
+Ultimo controllo: 2026-12-24. Avvisi su truffe via SMS, email, telefono e chat da valutare per nuove regole in `scam_rules.json` (le regole si scrivono a mano e si validano con `python scripts/collect_alerts.py --check`).
 
 | Visto il | Fonte | Avviso |
 |---|---|---|
+| 2026-12-24 | CERT-AgID | [BTMob RAT diffuso via SMS attraverso un falso sito della Regione Toscana](https://cert-agid.gov.it/news/btmob-rat-diffuso-via-sms-attraverso-un-falso-sito-della-regione-toscana/) |
 | 2026-12-23 | CERT-AgID | [Falso rimborso INPS: un operatore guida la vittima in tempo reale](https://cert-agid.gov.it/news/falso-rimborso-inps-un-operatore-guida-la-vittima-in-tempo-reale/) |
 | 2026-12-22 | CERT-AgID | [Falsi documenti di spedizione veicolano Overlord RAT](https://cert-agid.gov.it/news/falsi-documenti-di-spedizione-veicolano-overlord-rat/) |
 | 2026-12-20 | Polizia di Stato – Commissariato di PS Online | [FALSE RICHIESTE DI DOCUMENTAZIONE A NOME DELLA POLIZIA POSTALE: ATTENZIONE ALLE PEC FRAUDOLENTE](https://www.commissariatodips.it/notizie/articolo/false-richieste-di-documentazione-a-nome-della-polizia-postale-attenzione-alle-pec-fraudolente/index.html) |
