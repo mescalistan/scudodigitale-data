@@ -1,6 +1,6 @@
 # Nuove truffe segnalate
 
-Ultimo controllo: 2026-12-24. Avvisi su truffe via SMS, email, telefono e chat da valutare per nuove regole in `scam_rules.json` (le regole si scrivono a mano e si validano con `python scripts/collect_alerts.py --check`).
+Ultimo controllo: 2026-12-25. Avvisi su truffe via SMS, email, telefono e chat da valutare per nuove regole in `scam_rules.json` (le regole si scrivono a mano e si validano con `python scripts/collect_alerts.py --check`).
 
 | Visto il | Fonte | Avviso |
 |---|---|---|
@@ -46,4 +46,4 @@ Ultimo controllo: 2026-12-24. Avvisi su truffe via SMS, email, telefono e chat d
 - FTC Consumer Alerts: https://www.consumer.ftc.gov/blog/gd-rss.xml non disponibile (HTTPError)
 - FTC Consumer Alerts: nessun indirizzo disponibile oggi
 - NCSC UK: 20 avvisi letti da https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml
-- Pagine di avvisi lette: 1
+- Pagine di avvisi lette: 0

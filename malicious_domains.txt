@@ -1,5 +1,5 @@
 # Domini malevoli citati negli avvisi pubblici (Polizia di Stato, CERT-AgID, FTC, NCSC)
-# Aggiornato: 2026-12-24 · voci: 2 · conservate 180 giorni
+# Aggiornato: 2026-12-25 · voci: 2 · conservate 180 giorni
 # Generato da scripts/collect_alerts.py: non modificare a mano.
 ccprotezione-minori.com
 sistemats4sanitafinanzeit.online
