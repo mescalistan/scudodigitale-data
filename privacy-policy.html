@@ -21,7 +21,8 @@
 <h1>Scudo Digitale – Informativa sulla privacy</h1>
 <p class="muted">Ultimo aggiornamento: dicembre 2026</p>
 
-<p>Scudo Digitale è un'app che protegge una persona da siti truffa e raggiri online. Può essere configurata da un
+<p>Scudo Digitale è un'app che protegge una persona da siti truffa e raggiri online e, se si accende il modulo
+Anti-Gioco, dal gioco d'azzardo. Può essere configurata da un
 familiare con il consenso informato della persona protetta (modalità Tutore) oppure dalla persona stessa sul
 proprio telefono (modalità Personale, senza PIN né avvisi a terzi). Lo sviluppatore <strong>non
 gestisce alcun server</strong> e <strong>non riceve alcun dato</strong> dall'app.</p>
@@ -42,7 +43,12 @@ gestisce alcun server</strong> e <strong>non riceve alcun dato</strong> dall'app
     l'installazione di app da fonti sconosciute, per mostrare un avviso. Per capire se è in corso una chiamata
     usa solo la modalità audio del telefono: non legge chiamate, numeri o registro chiamate. Non legge
     la rubrica o le foto. I testi letti sono analizzati in memoria e scartati subito.</li>
-  <li><strong>SMS, email, messaggi e social</strong>: solo nelle app di SMS, email, chat e social (es. Messaggi,
+  <li><strong>Modulo Anti-Gioco (facoltativo)</strong>: se lo accendi, il servizio di accessibilità riconosce anche le
+    app di gioco d'azzardo dal loro nome, le loro schede nello store e le ricerche già inviate nei browser e nelle app
+    di ricerca. Ciò che stai ancora scrivendo non viene valutato. Il testo delle ricerche è esaminato in memoria e
+    subito scartato: nel registro resta solo "ricerca di gioco bloccata". Giorni senza gioco e tentativi bloccati sono
+    salvati solo sul telefono.</li>
+  <li><strong>SMS, email, messaggi e social (modulo Anti-Truffa)</strong>: solo nelle app di SMS, email, chat e social (es. Messaggi,
     Gmail, Outlook, WhatsApp, Telegram, Messenger, Instagram, Facebook) il servizio di accessibilità esamina il testo
     visibile e le notifiche in arrivo per riconoscere link truffa e messaggi di phishing, mostrare un avviso, bloccare
     il tocco sul link e nascondere le conversazioni truffa nell'elenco. L'analisi avviene solo sul telefono; il testo
@@ -54,18 +60,20 @@ gestisce alcun server</strong> e <strong>non riceve alcun dato</strong> dall'app
     della chat e la apre nella condivisione di Android con un messaggio precompilato. È la persona a scegliere se e a
     chi inviarla; l'immagine temporanea viene cancellata alla condivisione successiva o al riavvio del servizio.</li>
   <li><strong>Registro di sicurezza</strong>: conservato solo sul telefono e visibile solo con il PIN del
-    familiare. Contiene i siti pericolosi bloccati e gli eventi di manomissione (massimo 5.000 righe).</li>
+    familiare. Contiene i siti e le app bloccati e gli eventi di manomissione, compresa la SIM tolta o cambiata in modalità Tutore (massimo 5.000 righe).</li>
   <li><strong>PIN e contatto del familiare</strong>: il PIN è salvato solo come impronta crittografica; nome
     e numero del familiare sono cifrati sul dispositivo.</li>
 </ul>
 
 <h2>Dati trasmessi</h2>
 <ul>
-  <li><strong>Liste anti-truffa</strong>: l'app scarica periodicamente liste pubbliche (HaGeZi,
+  <li><strong>Liste pubbliche, solo quelle dei moduli accesi</strong>. Anti-Truffa: l'app scarica periodicamente liste pubbliche (HaGeZi,
     OpenPhish, Phishing Army, Block List Project, CONSOB, CERT-AgID), la rubrica pubblica dei numeri ufficiali di banche ed enti
     e il file pubblico delle regole anti-truffa (<code>scam_rules.json</code>, con i domini degli avvisi di Polizia Postale,
     CERT-AgID, FTC e NCSC). Sono download in sola lettura: le richieste non contengono dati personali né il contenuto dei
     messaggi, che resta analizzato solo sul telefono.</li>
+  <li><strong>Anti-Gioco</strong>: l'app scarica in sola lettura l'elenco dei siti di gioco inibiti dell'Agenzia delle
+    Dogane e dei Monopoli (ADM) e la lista HaGeZi Gambling.</li>
   <li><strong>Blocco della pubblicità (facoltativo, spento di serie)</strong>: se attivi l'interruttore "Blocca pubblicità
     invasiva e tracker", l'app scarica in sola lettura anche una lista pubblica di domini pubblicitari (HaGeZi Light).
     Il blocco avviene sul telefono e non viene registrato né inviato a nessuno.</li>
@@ -79,7 +87,8 @@ gestisce alcun server</strong> e <strong>non riceve alcun dato</strong> dall'app
     letti sul telefono. Queste richieste sono soggette all'informativa di rdap.org e dei registri dei domini.</li>
   <li><strong>Avvisi al familiare (facoltativi)</strong>: se il familiare li configura, l'app invia al suo bot
     Telegram o al suo webhook <em>solo</em> il nome dei siti pericolosi bloccati, il tipo di messaggio truffa con il dominio rilevato
-    (mai il testo del messaggio), gli eventi di manomissione e
+    (mai il testo del messaggio), i siti e le app di gioco bloccati, le ricerche di gioco bloccate (mai il testo
+    cercato), i giorni senza gioco, gli eventi di manomissione e
     un report giornaliero di stato. Questi messaggi sono soggetti alle informative di Telegram o del servizio
     scelto dal familiare.</li>
 </ul>
