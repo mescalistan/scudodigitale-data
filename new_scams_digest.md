@@ -1,6 +1,6 @@
 # Nuove truffe segnalate
 
-Ultimo controllo: 2026-12-27. Avvisi su truffe via SMS, email, telefono e chat da valutare per nuove regole in `scam_rules.json` (le regole si scrivono a mano e si validano con `python scripts/collect_alerts.py --check`).
+Ultimo controllo: 2026-12-28. Avvisi su truffe via SMS, email, telefono e chat da valutare per nuove regole in `scam_rules.json` (le regole si scrivono a mano e si validano con `python scripts/collect_alerts.py --check`).
 
 | Visto il | Fonte | Avviso |
 |---|---|---|
